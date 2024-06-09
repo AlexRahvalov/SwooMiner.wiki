@@ -1,2 +1,2 @@
-Welcome to the SwooMiner wiki!
-- [Как работает сервис SwooPay?]
+Добро пожаловать в вики SwooMiner!
+- Как работает сервис SwooPay?
